@@ -2398,9 +2398,24 @@ function getEngine(): Engine | null {
         }
       }
     }
-    // Subtle distant guerrilla campfire glow tucked beside the forest ridge
-    const campGlow = new THREE.Mesh(new THREE.ConeGeometry(0.7, 1.5, 7), fireCoreMat);
-    campGlow.position.set(2.4, 0.75, -10.5);
+    // Authentic layered guerrilla campfire (crossed charred firewood logs + inner crimson/orange/yellow flames)
+    const logMat = new THREE.MeshToonMaterial({ color: "#2b190e", gradientMap: toonRamp });
+    const innerFireMat = new THREE.MeshBasicMaterial({ color: "#ffe169" });
+    const outerFireMat = new THREE.MeshBasicMaterial({ color: "#e8531a" });
+    for (const ang of [-0.5, 0.5]) {
+      const lg = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.18, 1.8, 7), logMat);
+      lg.rotation.z = Math.PI / 2;
+      lg.rotation.y = ang;
+      lg.position.set(2.4, 0.20, -10.5);
+      guerrillaGroup.add(lg);
+    }
+    const campOuter = new THREE.Mesh(new THREE.DodecahedronGeometry(0.62, 0), outerFireMat);
+    campOuter.scale.set(1.0, 1.45, 1.0);
+    campOuter.position.set(2.4, 0.72, -10.5);
+    guerrillaGroup.add(campOuter);
+    const campGlow = new THREE.Mesh(new THREE.DodecahedronGeometry(0.38, 0), innerFireMat);
+    campGlow.scale.set(0.9, 1.5, 0.9);
+    campGlow.position.set(2.4, 0.80, -10.35);
     guerrillaGroup.add(campGlow);
     guerrillaGroup.visible = false;
     scene.add(guerrillaGroup);

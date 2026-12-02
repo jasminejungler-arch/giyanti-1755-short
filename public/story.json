@@ -183,17 +183,17 @@
       "dateBadge": "IRISAN 1 • GIYANTI 1755",
       "note": "Irisan 1 tahun 1755 di Desa Giyanti, Mataram dibelah dua di meja perundingan",
       "clearHighlights": true,
-      "camera": { "center": [110.65, -7.58], "zoom": 40.0, "move": 1.0, "drift": 0.03 },
+      "camera": { "center": [110.65, -7.65], "zoom": 50.0, "move": 1.0, "drift": 0.03 },
       "highlights": [
         { "match": ["VOC_Pesisir"], "fill": "#2c5482", "t": 0.1 },
-        { "match": ["Yogyakarta_1755"], "fill": "#a82026", "flag": "yogya", "label": "YOGYAKARTA", "labelAt": [109.35, -7.92], "t": 1.2 },
-        { "match": ["Surakarta_1755"], "fill": "#d48824", "flag": "mataram", "label": "SURAKARTA", "labelAt": [111.88, -7.92], "t": 1.6 }
+        { "match": ["Yogyakarta_1755"], "fill": "#a82026", "flag": "yogya", "label": "YOGYAKARTA", "labelAt": [109.52, -8.38], "labelSize": 36, "t": 1.2 },
+        { "match": ["Surakarta_1755"], "fill": "#d48824", "flag": "mataram", "label": "SURAKARTA", "labelAt": [111.78, -8.38], "labelSize": 36, "t": 1.6 }
       ],
       "routes": [
         { "from": [110.58, -7.08], "to": [110.58, -8.25], "via": [110.56, -7.66], "kind": "attack", "color": "#f2c230", "t0": 0.8, "t1": 2.4 }
       ],
       "pins": [
-        { "at": [110.88, -6.80], "label": "GIYANTI", "icon": "treaty", "labelSide": "top", "size": 0.85, "t": 2.2 }
+        { "at": [110.75, -6.92], "label": "GIYANTI", "icon": "treaty", "labelSide": "top", "size": 0.85, "t": 2.2 }
       ],
       "callout": { "text": "IRISAN 1: PERJANJIAN GIYANTI 1755", "x": 0.5, "y": 0.25, "t": 0.3 }
     },
@@ -337,15 +337,15 @@
       "dateBadge": "PERJANJIAN SALATIGA • 1757",
       "note": "VOC menawari sepotong wilayah kecil asal berhenti perang -> Lahirlah Mangkunegaran",
       "clearHighlights": true,
-      "camera": { "center": [110.75, -7.62], "zoom": 40.0, "move": 1.0, "drift": 0.03 },
+      "camera": { "center": [110.75, -7.68], "zoom": 48.0, "move": 1.0, "drift": 0.03 },
       "highlights": [
         { "match": ["VOC_Pesisir"], "fill": "#2c5482", "t": 0.1 },
-        { "match": ["Yogyakarta_1755"], "fill": "#a82026", "label": "YOGYAKARTA", "labelAt": [109.18, -7.60], "t": 0.2 },
-        { "match": ["Surakarta_1755"], "fill": "#d48824", "label": "SURAKARTA", "labelAt": [112.10, -7.32], "t": 0.2 },
-        { "match": ["Mangkunegaran_1757"], "fill": "#147340", "flag": "mangkunegaran", "label": "MANGKUNEGARAN", "labelAt": [111.75, -8.65], "t": 1.6, "pulse": true }
+        { "match": ["Yogyakarta_1755"], "fill": "#a82026", "label": "YOGYAKARTA", "labelAt": [109.42, -7.65], "labelSize": 34, "t": 0.2 },
+        { "match": ["Surakarta_1755"], "fill": "#d48824", "label": "SURAKARTA", "labelAt": [112.00, -7.40], "labelSize": 34, "t": 0.2 },
+        { "match": ["Mangkunegaran_1757"], "fill": "#147340", "flag": "mangkunegaran", "label": "MANGKUNEGARAN", "labelAt": [111.35, -8.62], "labelSize": 34, "t": 1.6, "pulse": true }
       ],
       "pins": [
-        { "at": [110.50, -6.95], "label": "SALATIGA", "icon": "treaty", "labelSide": "top", "size": 0.85, "t": 0.8 }
+        { "at": [110.50, -6.96], "label": "SALATIGA", "icon": "treaty", "labelSide": "top", "size": 0.85, "t": 0.8 }
       ],
       "callout": { "text": "LAHIRNYA MANGKUNEGARAN • 1757", "x": 0.5, "y": 0.25, "t": 1.8 }
     },
@@ -360,19 +360,19 @@
       "characters": [
         {
           "id": "raffles",
-          "x": 0.25,
+          "x": 0.21,
           "y": 0.78,
           "face": "right",
-          "pose": "point",
+          "pose": "hold",
           "expr": "smug",
           "hold": "flag",
           "holdFlag": "britain_1801",
-          "size": 1.05,
+          "size": 1.04,
           "bubble": { "text": "RAFFLES • 1813", "t": 1.4, "style": "badge", "dur": 4.2 }
         },
         {
           "id": "hb1",
-          "x": 0.76,
+          "x": 0.79,
           "y": 0.78,
           "face": "left",
           "pose": "shock",
@@ -381,7 +381,7 @@
         }
       ],
       "props": [
-        { "icon": "quill_pen", "x": 0.51, "y": 0.76, "size": 1.08, "t": 2.2 }
+        { "icon": "quill_pen", "x": 0.54, "y": 0.77, "size": 0.98, "t": 2.2 }
       ],
       "callout": { "text": "IRISAN 3: INTERVENSI INGGRIS", "x": 0.5, "y": 0.27, "t": 0.35 }
     },
@@ -411,7 +411,7 @@
       "dateBadge": "4 KERATON • 4 IRISAN",
       "note": "Empat keraton, empat irisan. Semua berujung di meja perundingan",
       "clearHighlights": true,
-      "camera": { "center": [110.65, -7.65], "zoom": 38.0, "move": 0.8, "drift": 0.03 },
+      "camera": { "center": [110.65, -7.72], "zoom": 49.0, "move": 0.8, "drift": 0.03 },
       "highlights": [
         { "match": ["VOC_Pesisir"], "fill": "#2c5482", "t": 0.05 },
         { "match": ["Yogyakarta_1755"], "fill": "#a82026", "t": 0.1 },
@@ -420,10 +420,10 @@
         { "match": ["Pakualaman_1813"], "fill": "#1d4482", "t": 0.1 }
       ],
       "pins": [
-        { "at": [109.25, -7.30], "label": "YOGYAKARTA", "icon": "joglo_icon", "labelSide": "top", "size": 0.80, "t": 0.2 },
-        { "at": [111.95, -7.32], "label": "SURAKARTA", "icon": "joglo_icon", "labelSide": "top", "size": 0.80, "t": 0.5 },
-        { "at": [109.62, -8.12], "label": "PAKUALAMAN", "icon": "joglo_icon", "labelSide": "bottom", "size": 0.80, "t": 0.8 },
-        { "at": [111.68, -8.16], "label": "MANGKUNEGARAN", "icon": "joglo_icon", "labelSide": "bottom", "size": 0.80, "t": 1.1 }
+        { "at": [109.45, -7.24], "label": "YOGYAKARTA", "icon": "joglo_icon", "labelSide": "top", "size": 0.80, "t": 0.2 },
+        { "at": [111.82, -7.24], "label": "SURAKARTA", "icon": "joglo_icon", "labelSide": "top", "size": 0.80, "t": 0.5 },
+        { "at": [109.68, -8.02], "label": "PAKUALAMAN", "icon": "joglo_icon", "labelSide": "bottom", "size": 0.78, "t": 0.8 },
+        { "at": [111.58, -8.36], "label": "MANGKUNEGARAN", "icon": "joglo_icon", "labelSide": "bottom", "size": 0.78, "t": 1.1 }
       ],
       "callout": { "text": "4 KERATON DARI 1 MATARAM", "x": 0.5, "y": 0.25, "t": 0.3 }
     },
