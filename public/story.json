@@ -1,0 +1,551 @@
+{
+  "title": "Giyanti 1755, Satu Kerajaan Dibelah Empat",
+  "fps": 30,
+  "durationSec": 95.44,
+  "voice": "voice.mp3",
+  "masterAudio": "master_audio.wav",
+  "voiceGain": 1.0,
+  "basemap": "mataram_1755.geojson",
+  "showCaptions": true,
+  "cast": {
+    "pb3": {
+      "name": "Sunan Pakubuwono III",
+      "costume": {
+        "skin": "#c99062",
+        "coat": "#1a305c",
+        "vest": "#d48824",
+        "sash": "#f0c040",
+        "belt": "#e8b838",
+        "hat": "kuluk",
+        "hatColor": "#1a305c",
+        "beard": "moustache",
+        "beardColor": "#1c1614",
+        "collar": "kalung"
+      }
+    },
+    "hb1": {
+      "name": "Sultan Hamengkubuwono I",
+      "costume": {
+        "skin": "#c99062",
+        "coat": "#8c1d22",
+        "vest": "#f4e6c0",
+        "sash": "#f0c040",
+        "belt": "#d4a017",
+        "hat": "kuluk",
+        "hatColor": "#8c1d22",
+        "beard": "moustache",
+        "beardColor": "#1c1614",
+        "collar": "kalung"
+      }
+    },
+    "pb2": {
+      "name": "Sunan Pakubuwono II",
+      "costume": {
+        "skin": "#cfa888",
+        "coat": "#4a3328",
+        "vest": "#9c7a4c",
+        "sash": "#c9a048",
+        "belt": "#8c6b2e",
+        "hat": "kuluk",
+        "hatColor": "#3d2820",
+        "beard": "goatee",
+        "beardColor": "#595552",
+        "collar": "kalung"
+      }
+    },
+    "rm_said": {
+      "name": "Raden Mas Said",
+      "costume": {
+        "skin": "#c48a5c",
+        "coat": "#0f6b3a",
+        "vest": "#e8b838",
+        "sash": "#f0c040",
+        "belt": "#d4a017",
+        "hat": "turban",
+        "hatColor": "#0d4a28",
+        "plume": "#f0c040",
+        "beard": "moustache",
+        "beardColor": "#1a1614",
+        "collar": "kalung"
+      }
+    },
+    "voc_gov": {
+      "name": "Gubernur VOC",
+      "costume": {
+        "skin": "#f5cfb4",
+        "coat": "#1f324d",
+        "vest": "#e86a17",
+        "sash": "#f4efe0",
+        "belt": "#d4a017",
+        "hat": "tricorne",
+        "hatColor": "#181a1f",
+        "hair": "wig",
+        "hairColor": "#e6e2d8",
+        "collar": "cravat"
+      }
+    },
+    "raffles": {
+      "name": "T.S. Raffles",
+      "costume": {
+        "skin": "#f5ccb0",
+        "coat": "#b82222",
+        "vest": "#f5f0e2",
+        "sash": "#f0c040",
+        "belt": "#1e1e1e",
+        "hat": "bicorne",
+        "hatColor": "#161920",
+        "plume": "#ffffff",
+        "epaulets": true,
+        "collar": "cravat"
+      }
+    }
+  },
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 9.8,
+      "mode": "scene",
+      "env": "keraton_mataram",
+      "ambience": "court",
+      "dateBadge": "KERAJAAN MATARAM • JAWA",
+      "note": "Hook: Berapa keraton lahir dari Mataram? Bukan 2, jawabannya 4!",
+      "characters": [
+        {
+          "id": "hb1",
+          "x": 0.22,
+          "y": 0.78,
+          "face": "right",
+          "pose": "hold",
+          "expr": "smile",
+          "hold": "flag",
+          "holdFlag": "yogya",
+          "size": 1.0,
+          "bubble": { "text": "YOGYAKARTA", "t": 2.4, "style": "badge", "dur": 3.2 }
+        },
+        {
+          "id": "pb3",
+          "x": 0.78,
+          "y": 0.78,
+          "face": "left",
+          "pose": "hold",
+          "expr": "smile",
+          "hold": "flag",
+          "holdFlag": "mataram",
+          "size": 1.0,
+          "bubble": { "text": "SURAKARTA", "t": 3.4, "style": "badge", "dur": 3.2 }
+        }
+      ],
+      "props": [
+        { "icon": "keraton_split", "x": 0.50, "y": 0.72, "size": 1.05, "t": 6.4 }
+      ],
+      "callout": { "text": "BUKAN 2... TAPI 4 KERATON!", "x": 0.5, "y": 0.27, "t": 6.2 }
+    },
+    {
+      "start": 9.8,
+      "end": 14.5,
+      "mode": "scene",
+      "env": "giyanti_table",
+      "ambience": "court",
+      "dateBadge": "MEJA PERUNDINGAN • 1755–1813",
+      "note": "Pisau yang membelahnya tidak dipegang orang Jawa",
+      "characters": [
+        {
+          "id": "voc_gov",
+          "x": 0.23,
+          "y": 0.78,
+          "face": "right",
+          "pose": "hold",
+          "expr": "smug",
+          "hold": "quill",
+          "size": 1.02
+        },
+        {
+          "id": "raffles",
+          "x": 0.77,
+          "y": 0.78,
+          "face": "left",
+          "pose": "hold",
+          "expr": "smug",
+          "hold": "quill",
+          "size": 1.02
+        }
+      ],
+      "props": [
+        { "icon": "keraton_split", "x": 0.50, "y": 0.73, "size": 1.08, "t": 0.3 }
+      ],
+      "callout": { "text": "PISAU DI TANGAN ORANG LUAR", "x": 0.5, "y": 0.27, "t": 0.35 }
+    },
+    {
+      "start": 14.5,
+      "end": 22.8,
+      "mode": "map",
+      "ambience": "wind",
+      "dateBadge": "IRISAN 1 • GIYANTI 1755",
+      "note": "Irisan 1 tahun 1755 di Desa Giyanti, Mataram dibelah dua di meja perundingan",
+      "clearHighlights": true,
+      "camera": { "center": [110.65, -7.58], "zoom": 40.0, "move": 1.0, "drift": 0.03 },
+      "highlights": [
+        { "match": ["VOC_Pesisir"], "fill": "#2c5482", "t": 0.1 },
+        { "match": ["Yogyakarta_1755"], "fill": "#a82026", "flag": "yogya", "label": "YOGYAKARTA", "labelAt": [109.35, -7.92], "t": 1.2 },
+        { "match": ["Surakarta_1755"], "fill": "#d48824", "flag": "mataram", "label": "SURAKARTA", "labelAt": [111.88, -7.92], "t": 1.6 }
+      ],
+      "routes": [
+        { "from": [110.58, -7.08], "to": [110.58, -8.25], "via": [110.56, -7.66], "kind": "attack", "color": "#f2c230", "t0": 0.8, "t1": 2.4 }
+      ],
+      "pins": [
+        { "at": [110.88, -6.80], "label": "GIYANTI", "icon": "treaty", "labelSide": "top", "size": 0.85, "t": 2.2 }
+      ],
+      "callout": { "text": "IRISAN 1: PERJANJIAN GIYANTI 1755", "x": 0.5, "y": 0.25, "t": 0.3 }
+    },
+    {
+      "start": 22.8,
+      "end": 37.5,
+      "mode": "scene",
+      "env": "giyanti_table",
+      "ambience": "court",
+      "dateBadge": "DESA GIYANTI • 13 FEBRUARI 1755",
+      "note": "Pakubuwono III (Surakarta) vs Pangeran Mangkubumi / Sultan HB I (Yogyakarta)",
+      "characters": [
+        {
+          "id": "hb1",
+          "x": 0.24,
+          "y": 0.78,
+          "face": "right",
+          "pose": "hold",
+          "expr": "smug",
+          "hold": "keris",
+          "size": 1.04,
+          "bubble": { "text": "SULTAN HB I", "t": 4.2, "style": "badge", "dur": 5.5 }
+        },
+        {
+          "id": "pb3",
+          "x": 0.76,
+          "y": 0.78,
+          "face": "left",
+          "pose": "hold",
+          "expr": "smile",
+          "hold": "scroll",
+          "size": 1.04,
+          "bubble": { "text": "PAKUBUWONO III", "t": 0.8, "style": "badge", "dur": 4.5 }
+        }
+      ],
+      "props": [
+        { "icon": "treaty", "x": 0.50, "y": 0.76, "size": 1.15, "t": 0.3 }
+      ],
+      "callout": { "text": "PAMAN & KEPONAKAN BERPISAH", "x": 0.5, "y": 0.27, "t": 8.5 }
+    },
+    {
+      "start": 37.5,
+      "end": 48.2,
+      "mode": "scene",
+      "env": "surakarta_sickbed",
+      "ambience": "court",
+      "dateBadge": "SURAKARTA • 11 DESEMBER 1749",
+      "note": "6 tahun sebelumnya Pakubuwono II sakit parah menyerahkan kedaulatan Mataram ke VOC",
+      "characters": [
+        {
+          "id": "pb2",
+          "x": 0.25,
+          "y": 0.78,
+          "face": "right",
+          "pose": "give",
+          "expr": "sad",
+          "hold": "crown",
+          "size": 1.02,
+          "bubble": { "text": "KEDAULATAN MATARAM...", "t": 3.5, "style": "speech", "dur": 4.2 }
+        },
+        {
+          "id": "voc_gov",
+          "x": 0.76,
+          "y": 0.78,
+          "face": "left",
+          "pose": "hold",
+          "expr": "smug",
+          "hold": "flag",
+          "holdFlag": "voc",
+          "size": 1.04
+        }
+      ],
+      "props": [
+        { "icon": "treaty", "x": 0.51, "y": 0.77, "size": 1.10, "t": 2.6 }
+      ],
+      "callout": { "text": "1749: DISERAHKAN KE VOC", "x": 0.5, "y": 0.27, "t": 0.4 }
+    },
+    {
+      "start": 48.2,
+      "end": 54.6,
+      "mode": "map",
+      "ambience": "wind",
+      "dateBadge": "TAHTA JAWA • BAYANGAN VOC",
+      "note": "Sejak hari itu tahta Jawa tak lagi sepenuhnya milik orang Jawa",
+      "clearHighlights": true,
+      "camera": { "center": [109.3, -7.0], "zoom": 27.0, "move": 1.0, "drift": 0.03 },
+      "highlights": [
+        { "match": ["VOC_West"], "fill": "#224a78", "flag": "voc", "label": "VOC BATAVIA", "labelAt": [106.95, -6.58], "t": 0.2 },
+        { "match": ["VOC_Pasisir"], "fill": "#224a78", "t": 0.4 },
+        { "match": ["Mataram_Full"], "fill": "#c98b34", "label": "MATARAM", "labelAt": [111.05, -8.10], "t": 0.5 }
+      ],
+      "routes": [
+        { "from": [106.85, -6.18], "to": [110.75, -7.52], "via": [109.2, -6.55], "kind": "attack", "color": "#e86a17", "t0": 0.4, "t1": 2.4 }
+      ],
+      "props": [
+        { "icon": "crown", "at": [110.75, -7.52], "size": 0.92, "t": 0.6 }
+      ],
+      "callout": { "text": "TAHTA DI BAWAH KENDALI VOC", "x": 0.5, "y": 0.25, "t": 0.35 }
+    },
+    {
+      "start": 54.6,
+      "end": 60.8,
+      "mode": "scene",
+      "env": "salatiga_forest",
+      "ambience": "jungle",
+      "dateBadge": "IRISAN 2 • 1757",
+      "note": "Pemberontak sulit dikalahkan: Raden Mas Said (Pangeran Sambernyawa)",
+      "characters": [
+        {
+          "id": "rm_said",
+          "x": 0.26,
+          "y": 0.78,
+          "face": "right",
+          "pose": "fight",
+          "expr": "angry",
+          "hold": "keris",
+          "size": 1.06,
+          "bubble": { "text": "RADEN MAS SAID!", "t": 1.8, "style": "badge", "dur": 3.4 }
+        },
+        {
+          "id": "voc_gov",
+          "x": 0.76,
+          "y": 0.78,
+          "face": "left",
+          "pose": "shock",
+          "expr": "worried",
+          "hold": "musket",
+          "size": 1.02
+        }
+      ],
+      "props": [
+        { "icon": "battle", "x": 0.52, "y": 0.75, "size": 1.02, "t": 1.2 }
+      ],
+      "callout": { "text": "IRISAN 2: PEMBERONTAK TAK TERKALAHKAN", "x": 0.5, "y": 0.27, "t": 0.3 }
+    },
+    {
+      "start": 60.8,
+      "end": 69.2,
+      "mode": "map",
+      "ambience": "wind",
+      "dateBadge": "PERJANJIAN SALATIGA • 1757",
+      "note": "VOC menawari sepotong wilayah kecil asal berhenti perang -> Lahirlah Mangkunegaran",
+      "clearHighlights": true,
+      "camera": { "center": [110.75, -7.62], "zoom": 40.0, "move": 1.0, "drift": 0.03 },
+      "highlights": [
+        { "match": ["VOC_Pesisir"], "fill": "#2c5482", "t": 0.1 },
+        { "match": ["Yogyakarta_1755"], "fill": "#a82026", "label": "YOGYAKARTA", "labelAt": [109.18, -7.60], "t": 0.2 },
+        { "match": ["Surakarta_1755"], "fill": "#d48824", "label": "SURAKARTA", "labelAt": [112.10, -7.32], "t": 0.2 },
+        { "match": ["Mangkunegaran_1757"], "fill": "#147340", "flag": "mangkunegaran", "label": "MANGKUNEGARAN", "labelAt": [111.75, -8.65], "t": 1.6, "pulse": true }
+      ],
+      "pins": [
+        { "at": [110.50, -6.95], "label": "SALATIGA", "icon": "treaty", "labelSide": "top", "size": 0.85, "t": 0.8 }
+      ],
+      "callout": { "text": "LAHIRNYA MANGKUNEGARAN • 1757", "x": 0.5, "y": 0.25, "t": 1.8 }
+    },
+    {
+      "start": 69.2,
+      "end": 76.2,
+      "mode": "scene",
+      "env": "yogya_1813_british",
+      "ambience": "battle",
+      "dateBadge": "IRISAN 3 • YOGYAKARTA 1813",
+      "note": "Pelakunya Inggris di bawah Raffles, memotong lagi sebagian wilayah Yogyakarta",
+      "characters": [
+        {
+          "id": "raffles",
+          "x": 0.25,
+          "y": 0.78,
+          "face": "right",
+          "pose": "point",
+          "expr": "smug",
+          "hold": "flag",
+          "holdFlag": "britain_1801",
+          "size": 1.05,
+          "bubble": { "text": "RAFFLES • 1813", "t": 1.4, "style": "badge", "dur": 4.2 }
+        },
+        {
+          "id": "hb1",
+          "x": 0.76,
+          "y": 0.78,
+          "face": "left",
+          "pose": "shock",
+          "expr": "angry",
+          "size": 1.02
+        }
+      ],
+      "props": [
+        { "icon": "quill_pen", "x": 0.51, "y": 0.76, "size": 1.08, "t": 2.2 }
+      ],
+      "callout": { "text": "IRISAN 3: INTERVENSI INGGRIS", "x": 0.5, "y": 0.27, "t": 0.35 }
+    },
+    {
+      "start": 76.2,
+      "end": 78.6,
+      "mode": "map",
+      "ambience": "wind",
+      "dateBadge": "PAKUALAMAN • 1813",
+      "note": "Lahirlah Pakualaman",
+      "clearHighlights": true,
+      "camera": { "center": [110.55, -7.65], "zoom": 44.0, "move": 0.8, "drift": 0.03 },
+      "highlights": [
+        { "match": ["VOC_Pesisir"], "fill": "#2c5482", "t": 0.05 },
+        { "match": ["Yogyakarta_1755"], "fill": "#a82026", "t": 0.05 },
+        { "match": ["Surakarta_1755"], "fill": "#d48824", "t": 0.05 },
+        { "match": ["Mangkunegaran_1757"], "fill": "#147340", "t": 0.05 },
+        { "match": ["Pakualaman_1813"], "fill": "#1d4482", "flag": "pakualaman", "label": "PAKUALAMAN", "labelAt": [109.90, -8.35], "t": 0.2, "pulse": true }
+      ],
+      "callout": { "text": "KERATON KE-4: PAKUALAMAN!", "x": 0.5, "y": 0.25, "t": 0.2 }
+    },
+    {
+      "start": 78.6,
+      "end": 85.4,
+      "mode": "map",
+      "ambience": "court",
+      "dateBadge": "4 KERATON • 4 IRISAN",
+      "note": "Empat keraton, empat irisan. Semua berujung di meja perundingan",
+      "clearHighlights": true,
+      "camera": { "center": [110.65, -7.65], "zoom": 38.0, "move": 0.8, "drift": 0.03 },
+      "highlights": [
+        { "match": ["VOC_Pesisir"], "fill": "#2c5482", "t": 0.05 },
+        { "match": ["Yogyakarta_1755"], "fill": "#a82026", "t": 0.1 },
+        { "match": ["Surakarta_1755"], "fill": "#d48824", "t": 0.1 },
+        { "match": ["Mangkunegaran_1757"], "fill": "#147340", "t": 0.1 },
+        { "match": ["Pakualaman_1813"], "fill": "#1d4482", "t": 0.1 }
+      ],
+      "pins": [
+        { "at": [109.25, -7.30], "label": "YOGYAKARTA", "icon": "joglo_icon", "labelSide": "top", "size": 0.80, "t": 0.2 },
+        { "at": [111.95, -7.32], "label": "SURAKARTA", "icon": "joglo_icon", "labelSide": "top", "size": 0.80, "t": 0.5 },
+        { "at": [109.62, -8.12], "label": "PAKUALAMAN", "icon": "joglo_icon", "labelSide": "bottom", "size": 0.80, "t": 0.8 },
+        { "at": [111.68, -8.16], "label": "MANGKUNEGARAN", "icon": "joglo_icon", "labelSide": "bottom", "size": 0.80, "t": 1.1 }
+      ],
+      "callout": { "text": "4 KERATON DARI 1 MATARAM", "x": 0.5, "y": 0.25, "t": 0.3 }
+    },
+    {
+      "start": 85.4,
+      "end": 90.0,
+      "mode": "scene",
+      "env": "giyanti_table",
+      "ambience": "court",
+      "dateBadge": "DIPLOMASI KOLONIAL",
+      "note": "Cara paling murah kuasai kerajaan: bukan dengan peluru, tapi dengan pena",
+      "characters": [
+        {
+          "id": "voc_gov",
+          "x": 0.76,
+          "y": 0.78,
+          "face": "left",
+          "pose": "hold",
+          "expr": "smug",
+          "hold": "quill",
+          "size": 1.05,
+          "bubble": { "text": "DENGAN PENA!", "t": 2.4, "style": "badge", "dur": 2.2 }
+        }
+      ],
+      "props": [
+        { "icon": "cannon", "x": 0.24, "y": 0.77, "size": 1.18, "t": 0.4 },
+        { "icon": "cross", "x": 0.24, "y": 0.57, "size": 0.95, "t": 1.4 },
+        { "icon": "quill_pen", "x": 0.50, "y": 0.76, "size": 1.20, "t": 2.0 }
+      ],
+      "callout": { "text": "BUKAN PELURU, TAPI PENA", "x": 0.5, "y": 0.27, "t": 0.4 }
+    },
+    {
+      "start": 90.0,
+      "end": 93.0,
+      "mode": "scene",
+      "env": "keraton_mataram",
+      "ambience": "court",
+      "dateBadge": "WARISAN MATARAM",
+      "note": "Jadi berapa keraton lahir dari Mataram? Sekarang kamu tahu jawabannya",
+      "characters": [
+        {
+          "id": "hb1",
+          "x": 0.22,
+          "y": 0.78,
+          "face": "right",
+          "pose": "idle",
+          "expr": "sad",
+          "size": 1.0
+        },
+        {
+          "id": "pb3",
+          "x": 0.78,
+          "y": 0.78,
+          "face": "left",
+          "pose": "idle",
+          "expr": "sad",
+          "size": 1.0
+        }
+      ],
+      "props": [
+        { "icon": "keraton_split", "x": 0.50, "y": 0.73, "size": 1.15, "t": 0.2 }
+      ],
+      "callout": { "text": "EMPAT KERATON MATARAM", "x": 0.5, "y": 0.27, "t": 0.25 }
+    },
+    {
+      "start": 93.0,
+      "end": 95.44,
+      "mode": "scene",
+      "env": "giyanti_table",
+      "ambience": "court",
+      "dateBadge": "SIAPA PEMEGANG PISAUNYA?",
+      "note": "Penutup: Dan kamu tahu siapa yang memegang pisaunya",
+      "characters": [
+        {
+          "id": "voc_gov",
+          "x": 0.24,
+          "y": 0.78,
+          "face": "right",
+          "pose": "hold",
+          "expr": "smug",
+          "hold": "quill",
+          "size": 1.04
+        },
+        {
+          "id": "raffles",
+          "x": 0.76,
+          "y": 0.78,
+          "face": "left",
+          "pose": "hold",
+          "expr": "smug",
+          "hold": "quill",
+          "size": 1.04
+        }
+      ],
+      "props": [
+        { "icon": "quill_pen", "x": 0.50, "y": 0.76, "size": 1.15, "t": 0.15 }
+      ],
+      "callout": { "text": "DIPECAH DI MEJA PERUNDINGAN", "x": 0.5, "y": 0.27, "t": 0.2 }
+    }
+  ],
+  "sfx": [
+    { "t": 0.2, "file": "gong.wav", "gain": 0.55 },
+    { "t": 6.2, "file": "war_drum.wav", "gain": 0.58 },
+    { "t": 10.0, "file": "sword_draw.wav", "gain": 0.58 },
+    { "t": 14.7, "file": "chalk.wav", "gain": 0.50 },
+    { "t": 16.0, "file": "tear.wav", "gain": 0.56 },
+    { "t": 23.0, "file": "paper.wav", "gain": 0.50 },
+    { "t": 27.0, "file": "pop.wav", "gain": 0.48 },
+    { "t": 37.7, "file": "bell.wav", "gain": 0.52 },
+    { "t": 40.5, "file": "paper.wav", "gain": 0.48 },
+    { "t": 48.4, "file": "horn.wav", "gain": 0.54 },
+    { "t": 54.8, "file": "clash.wav", "gain": 0.56 },
+    { "t": 56.5, "file": "war_drum.wav", "gain": 0.55 },
+    { "t": 61.0, "file": "paper.wav", "gain": 0.48 },
+    { "t": 62.6, "file": "chalk.wav", "gain": 0.52 },
+    { "t": 69.4, "file": "boom.wav", "gain": 0.56 },
+    { "t": 71.5, "file": "tear.wav", "gain": 0.54 },
+    { "t": 76.4, "file": "chalk.wav", "gain": 0.52 },
+    { "t": 78.8, "file": "chime.wav", "gain": 0.50 },
+    { "t": 85.6, "file": "whoosh.wav", "gain": 0.46 },
+    { "t": 87.5, "file": "paper.wav", "gain": 0.52 },
+    { "t": 90.2, "file": "gong.wav", "gain": 0.58 },
+    { "t": 93.2, "file": "sword_draw.wav", "gain": 0.55 }
+  ]
+}

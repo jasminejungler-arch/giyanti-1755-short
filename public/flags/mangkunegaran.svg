@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 60">
+  <!-- Kadipaten Mangkunegaran Pare Anom (Iconic Green & Royal Gold) -->
+  <rect width="90" height="60" fill="#0f6b3a"/>
+  <polygon points="0,0 90,0 90,14 0,14" fill="#f0c040"/>
+  <polygon points="0,46 90,46 90,60 0,60" fill="#f0c040"/>
+  <circle cx="45" cy="30" r="12" fill="#0b4d29" stroke="#f0c040" stroke-width="2.5"/>
+  <text x="45" y="34" text-anchor="middle" font-family="serif" font-weight="900" font-size="11" fill="#f0c040">MN</text>
+  <rect width="90" height="60" fill="none" stroke="#161616" stroke-width="2.5"/>
+</svg>

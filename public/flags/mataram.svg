@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 60">
+  <!-- Kasunanan Surakarta / Mataram Gula Klapa & Royal Gold Sun-Crescent -->
+  <rect width="90" height="30" fill="#a81c22"/>
+  <rect y="30" width="90" height="30" fill="#f5f0e2"/>
+  <circle cx="45" cy="30" r="16" fill="#1d2f6b" stroke="#f0c040" stroke-width="2.6"/>
+  <path d="M 45 19 L 47.5 26.5 L 55 26.5 L 49 31 L 51.5 38.5 L 45 34 L 38.5 38.5 L 41 31 L 35 26.5 L 42.5 26.5 Z" fill="#f0c040"/>
+  <rect width="90" height="60" fill="none" stroke="#161616" stroke-width="2.5"/>
+</svg>
